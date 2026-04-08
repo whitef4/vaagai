@@ -1,6 +1,0 @@
-2026/03/24-08:59:04.949 8aa8 Reusing MANIFEST c:\Users\91936\Desktop\Vaagay-the-farm-fresh\.tmp\headless-edge-profile\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
-2026/03/24-08:59:04.956 8aa8 Recovering log #10
-2026/03/24-08:59:04.957 8aa8 Reusing old log c:\Users\91936\Desktop\Vaagay-the-farm-fresh\.tmp\headless-edge-profile\Default\EdgeCoupons/coupons_data.db/000010.log 
-2026/03/24-08:59:07.119 4fc0 Level-0 table #14: started
-2026/03/24-08:59:07.124 4fc0 Level-0 table #14: 681735 bytes OK
-2026/03/24-08:59:07.127 4fc0 Delete type=0 #10
