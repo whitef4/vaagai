@@ -1,0 +1,1058 @@
+﻿[
+  {
+    "id": "P001",
+    "slug": "seeraga-samba-rice",
+    "name": "Seeraga Samba Rice (Traditional Aromatic)",
+    "category": "Rice",
+    "images": [
+      "https://picsum.photos/seed/seeraga-samba-rice-1/900/900",
+      "https://picsum.photos/seed/seeraga-samba-rice-2/900/900"
+    ],
+    "originalPrice": 189,
+    "salePrice": 159,
+    "discountPercent": 16,
+    "rating": 4.7,
+    "reviewCount": 328,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "1 kg",
+        "price": 159
+      },
+      {
+        "weight": "5 kg",
+        "price": 749
+      }
+    ],
+    "description": "Seeraga Samba Rice (Traditional Aromatic) sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Unpolished native rice grains",
+    "tags": [
+      "best-selling",
+      "vaagy-special"
+    ]
+  },
+  {
+    "id": "P002",
+    "slug": "red-rice-matta",
+    "name": "Red Rice (Kerala Matta)",
+    "category": "Rice",
+    "images": [
+      "https://picsum.photos/seed/red-rice-matta-1/900/900",
+      "https://picsum.photos/seed/red-rice-matta-2/900/900"
+    ],
+    "originalPrice": 199,
+    "salePrice": 169,
+    "discountPercent": 15,
+    "rating": 4.6,
+    "reviewCount": 241,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "1 kg",
+        "price": 169
+      },
+      {
+        "weight": "5 kg",
+        "price": 805
+      }
+    ],
+    "description": "Red Rice (Kerala Matta) sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Unpolished native rice grains",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P003",
+    "slug": "black-rice-karuppu-kavuni",
+    "name": "Black Rice (Karuppu Kavuni)",
+    "category": "Rice",
+    "images": [
+      "https://picsum.photos/seed/black-rice-karuppu-kavuni-1/900/900",
+      "https://picsum.photos/seed/black-rice-karuppu-kavuni-2/900/900"
+    ],
+    "originalPrice": 269,
+    "salePrice": 229,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "reviewCount": 179,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 g",
+        "price": 129
+      },
+      {
+        "weight": "1 kg",
+        "price": 229
+      }
+    ],
+    "description": "Black Rice (Karuppu Kavuni) sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Unpolished native rice grains",
+    "tags": [
+      "vaagy-special",
+      "new"
+    ]
+  },
+  {
+    "id": "P004",
+    "slug": "foxtail-millet-thinai",
+    "name": "Foxtail Millet (Thinai)",
+    "category": "Millets",
+    "images": [
+      "https://picsum.photos/seed/foxtail-millet-thinai-1/900/900",
+      "https://picsum.photos/seed/foxtail-millet-thinai-2/900/900"
+    ],
+    "originalPrice": 179,
+    "salePrice": 149,
+    "discountPercent": 17,
+    "rating": 4.7,
+    "reviewCount": 302,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 g",
+        "price": 82
+      },
+      {
+        "weight": "1 kg",
+        "price": 149
+      }
+    ],
+    "description": "Foxtail Millet (Thinai) sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Whole millet grains",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P005",
+    "slug": "finger-millet-ragi",
+    "name": "Finger Millet (Ragi)",
+    "category": "Millets",
+    "images": [
+      "https://picsum.photos/seed/finger-millet-ragi-1/900/900",
+      "https://picsum.photos/seed/finger-millet-ragi-2/900/900"
+    ],
+    "originalPrice": 129,
+    "salePrice": 109,
+    "discountPercent": 16,
+    "rating": 4.7,
+    "reviewCount": 355,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 g",
+        "price": 59
+      },
+      {
+        "weight": "1 kg",
+        "price": 109
+      }
+    ],
+    "description": "Finger Millet (Ragi) sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Whole millet grains",
+    "tags": [
+      "best-selling",
+      "new"
+    ]
+  },
+  {
+    "id": "P006",
+    "slug": "kodo-millet-varagu",
+    "name": "Kodo Millet (Varagu)",
+    "category": "Millets",
+    "images": [
+      "https://picsum.photos/seed/kodo-millet-varagu-1/900/900",
+      "https://picsum.photos/seed/kodo-millet-varagu-2/900/900"
+    ],
+    "originalPrice": 189,
+    "salePrice": 159,
+    "discountPercent": 16,
+    "rating": 4.5,
+    "reviewCount": 167,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 g",
+        "price": 86
+      },
+      {
+        "weight": "1 kg",
+        "price": 159
+      }
+    ],
+    "description": "Kodo Millet (Varagu) sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Whole millet grains",
+    "tags": [
+      "vaagy-special"
+    ]
+  },
+  {
+    "id": "P007",
+    "slug": "barnyard-millet-kuthiraivali",
+    "name": "Barnyard Millet (Kuthiraivali)",
+    "category": "Millets",
+    "images": [
+      "https://picsum.photos/seed/barnyard-millet-kuthiraivali-1/900/900",
+      "https://picsum.photos/seed/barnyard-millet-kuthiraivali-2/900/900"
+    ],
+    "originalPrice": 209,
+    "salePrice": 179,
+    "discountPercent": 14,
+    "rating": 4.6,
+    "reviewCount": 152,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 g",
+        "price": 96
+      },
+      {
+        "weight": "1 kg",
+        "price": 179
+      }
+    ],
+    "description": "Barnyard Millet (Kuthiraivali) sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Whole millet grains",
+    "tags": [
+      "new"
+    ]
+  },
+  {
+    "id": "P008",
+    "slug": "multi-millet-noodles-180g",
+    "name": "Multi Millet Noodles 180g",
+    "category": "Millet Noodles & Vermicelli",
+    "images": [
+      "https://picsum.photos/seed/multi-millet-noodles-180g-1/900/900",
+      "https://picsum.photos/seed/multi-millet-noodles-180g-2/900/900"
+    ],
+    "originalPrice": 89,
+    "salePrice": 69,
+    "discountPercent": 22,
+    "rating": 4.5,
+    "reviewCount": 411,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "180 g",
+        "price": 69
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 199
+      }
+    ],
+    "description": "Multi Millet Noodles 180g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Millet flour blend, wheat flour, natural seasonings",
+    "tags": [
+      "best-selling",
+      "combo"
+    ]
+  },
+  {
+    "id": "P009",
+    "slug": "foxtail-millet-noodles-180g",
+    "name": "Foxtail Millet Noodles 180g",
+    "category": "Millet Noodles & Vermicelli",
+    "images": [
+      "https://picsum.photos/seed/foxtail-millet-noodles-180g-1/900/900",
+      "https://picsum.photos/seed/foxtail-millet-noodles-180g-2/900/900"
+    ],
+    "originalPrice": 92,
+    "salePrice": 74,
+    "discountPercent": 20,
+    "rating": 4.4,
+    "reviewCount": 236,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "180 g",
+        "price": 74
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 214
+      }
+    ],
+    "description": "Foxtail Millet Noodles 180g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Millet flour blend, wheat flour, natural seasonings",
+    "tags": [
+      "new"
+    ]
+  },
+  {
+    "id": "P010",
+    "slug": "ragi-noodles-180g",
+    "name": "Ragi Noodles 180g",
+    "category": "Millet Noodles & Vermicelli",
+    "images": [
+      "https://picsum.photos/seed/ragi-noodles-180g-1/900/900",
+      "https://picsum.photos/seed/ragi-noodles-180g-2/900/900"
+    ],
+    "originalPrice": 90,
+    "salePrice": 72,
+    "discountPercent": 20,
+    "rating": 4.5,
+    "reviewCount": 289,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "180 g",
+        "price": 72
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 209
+      }
+    ],
+    "description": "Ragi Noodles 180g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Millet flour blend, wheat flour, natural seasonings",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P011",
+    "slug": "carrot-wheat-pasta-220g",
+    "name": "Carrot Wheat Pasta 220g",
+    "category": "Pasta",
+    "images": [
+      "https://picsum.photos/seed/carrot-wheat-pasta-220g-1/900/900",
+      "https://picsum.photos/seed/carrot-wheat-pasta-220g-2/900/900"
+    ],
+    "originalPrice": 120,
+    "salePrice": 95,
+    "discountPercent": 21,
+    "rating": 4.3,
+    "reviewCount": 142,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "220 g",
+        "price": 95
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 279
+      }
+    ],
+    "description": "Carrot Wheat Pasta 220g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Wheat semolina, vegetable solids, salt",
+    "tags": [
+      "new"
+    ]
+  },
+  {
+    "id": "P012",
+    "slug": "moringa-wheat-pasta-220g",
+    "name": "Moringa Wheat Pasta 220g",
+    "category": "Pasta",
+    "images": [
+      "https://picsum.photos/seed/moringa-wheat-pasta-220g-1/900/900",
+      "https://picsum.photos/seed/moringa-wheat-pasta-220g-2/900/900"
+    ],
+    "originalPrice": 125,
+    "salePrice": 99,
+    "discountPercent": 21,
+    "rating": 4.4,
+    "reviewCount": 119,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "220 g",
+        "price": 99
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 289
+      }
+    ],
+    "description": "Moringa Wheat Pasta 220g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Wheat semolina, vegetable solids, salt",
+    "tags": [
+      "vaagy-special",
+      "new"
+    ]
+  },
+  {
+    "id": "P013",
+    "slug": "beetroot-wheat-pasta-220g",
+    "name": "Beetroot Wheat Pasta 220g",
+    "category": "Pasta",
+    "images": [
+      "https://picsum.photos/seed/beetroot-wheat-pasta-220g-1/900/900",
+      "https://picsum.photos/seed/beetroot-wheat-pasta-220g-2/900/900"
+    ],
+    "originalPrice": 125,
+    "salePrice": 99,
+    "discountPercent": 21,
+    "rating": 4.4,
+    "reviewCount": 131,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "220 g",
+        "price": 99
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 289
+      }
+    ],
+    "description": "Beetroot Wheat Pasta 220g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Wheat semolina, vegetable solids, salt",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P014",
+    "slug": "palm-jaggery-karuppatti-500g",
+    "name": "Palm Jaggery (Karuppatti) 500g",
+    "category": "Jaggery & Sweeteners",
+    "images": [
+      "https://picsum.photos/seed/palm-jaggery-karuppatti-500g-1/900/900",
+      "https://picsum.photos/seed/palm-jaggery-karuppatti-500g-2/900/900"
+    ],
+    "originalPrice": 210,
+    "salePrice": 165,
+    "discountPercent": 21,
+    "rating": 4.8,
+    "reviewCount": 274,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 g",
+        "price": 165
+      },
+      {
+        "weight": "1 kg",
+        "price": 319
+      }
+    ],
+    "description": "Palm Jaggery (Karuppatti) 500g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Natural jaggery and traditional sweetener sources",
+    "tags": [
+      "best-selling",
+      "vaagy-special"
+    ]
+  },
+  {
+    "id": "P015",
+    "slug": "jaggery-powder-nattu-sakkarai-500g",
+    "name": "Jaggery Powder (Nattu Sakkarai) 500g",
+    "category": "Jaggery & Sweeteners",
+    "images": [
+      "https://picsum.photos/seed/jaggery-powder-nattu-sakkarai-500g-1/900/900",
+      "https://picsum.photos/seed/jaggery-powder-nattu-sakkarai-500g-2/900/900"
+    ],
+    "originalPrice": 149,
+    "salePrice": 119,
+    "discountPercent": 20,
+    "rating": 4.7,
+    "reviewCount": 319,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 g",
+        "price": 119
+      },
+      {
+        "weight": "1 kg",
+        "price": 229
+      }
+    ],
+    "description": "Jaggery Powder (Nattu Sakkarai) 500g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Natural jaggery and traditional sweetener sources",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P016",
+    "slug": "inthu-salt-rock-salt-1kg",
+    "name": "Inthu Salt (Rock Salt) 1kg",
+    "category": "Spices & Edibles",
+    "images": [
+      "https://picsum.photos/seed/inthu-salt-rock-salt-1kg-1/900/900",
+      "https://picsum.photos/seed/inthu-salt-rock-salt-1kg-2/900/900"
+    ],
+    "originalPrice": 79,
+    "salePrice": 62,
+    "discountPercent": 22,
+    "rating": 4.6,
+    "reviewCount": 188,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "1 kg",
+        "price": 62
+      }
+    ],
+    "description": "Inthu Salt (Rock Salt) 1kg sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Single-origin spice and edible pantry ingredient",
+    "tags": [
+      "new"
+    ]
+  },
+  {
+    "id": "P017",
+    "slug": "dry-ginger-powder-sukku-200g",
+    "name": "Dry Ginger Powder (Sukku) 200g",
+    "category": "Spices & Edibles",
+    "images": [
+      "https://picsum.photos/seed/dry-ginger-powder-sukku-200g-1/900/900",
+      "https://picsum.photos/seed/dry-ginger-powder-sukku-200g-2/900/900"
+    ],
+    "originalPrice": 139,
+    "salePrice": 109,
+    "discountPercent": 22,
+    "rating": 4.7,
+    "reviewCount": 141,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "100 g",
+        "price": 59
+      },
+      {
+        "weight": "200 g",
+        "price": 109
+      }
+    ],
+    "description": "Dry Ginger Powder (Sukku) 200g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Single-origin spice and edible pantry ingredient",
+    "tags": [
+      "vaagy-special"
+    ]
+  },
+  {
+    "id": "P018",
+    "slug": "a2-desi-cow-ghee-500ml",
+    "name": "A2 Desi Cow Ghee 500ml",
+    "category": "Pure Ghee",
+    "images": [
+      "https://picsum.photos/seed/a2-desi-cow-ghee-500ml-1/900/900",
+      "https://picsum.photos/seed/a2-desi-cow-ghee-500ml-2/900/900"
+    ],
+    "originalPrice": 820,
+    "salePrice": 699,
+    "discountPercent": 15,
+    "rating": 4.9,
+    "reviewCount": 401,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "250 ml",
+        "price": 379
+      },
+      {
+        "weight": "500 ml",
+        "price": 699
+      },
+      {
+        "weight": "1 L",
+        "price": 1369
+      }
+    ],
+    "description": "A2 Desi Cow Ghee 500ml sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Pure milk fat from grass-fed cattle",
+    "tags": [
+      "best-selling",
+      "vaagy-special"
+    ]
+  },
+  {
+    "id": "P019",
+    "slug": "country-buffalo-ghee-500ml",
+    "name": "Country Buffalo Ghee 500ml",
+    "category": "Pure Ghee",
+    "images": [
+      "https://picsum.photos/seed/country-buffalo-ghee-500ml-1/900/900",
+      "https://picsum.photos/seed/country-buffalo-ghee-500ml-2/900/900"
+    ],
+    "originalPrice": 730,
+    "salePrice": 619,
+    "discountPercent": 15,
+    "rating": 4.6,
+    "reviewCount": 167,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "250 ml",
+        "price": 339
+      },
+      {
+        "weight": "500 ml",
+        "price": 619
+      },
+      {
+        "weight": "1 L",
+        "price": 1199
+      }
+    ],
+    "description": "Country Buffalo Ghee 500ml sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Pure milk fat from grass-fed cattle",
+    "tags": [
+      "new"
+    ]
+  },
+  {
+    "id": "P020",
+    "slug": "multiflora-raw-honey-500g",
+    "name": "Multiflora Raw Honey 500g",
+    "category": "Honey",
+    "images": [
+      "https://picsum.photos/seed/multiflora-raw-honey-500g-1/900/900",
+      "https://picsum.photos/seed/multiflora-raw-honey-500g-2/900/900"
+    ],
+    "originalPrice": 399,
+    "salePrice": 329,
+    "discountPercent": 18,
+    "rating": 4.7,
+    "reviewCount": 262,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "250 g",
+        "price": 179
+      },
+      {
+        "weight": "500 g",
+        "price": 329
+      }
+    ],
+    "description": "Multiflora Raw Honey 500g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Raw natural honey",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P021",
+    "slug": "wild-forest-honey-250g",
+    "name": "Wild Forest Honey 250g",
+    "category": "Honey",
+    "images": [
+      "https://picsum.photos/seed/wild-forest-honey-250g-1/900/900",
+      "https://picsum.photos/seed/wild-forest-honey-250g-2/900/900"
+    ],
+    "originalPrice": 289,
+    "salePrice": 229,
+    "discountPercent": 21,
+    "rating": 4.8,
+    "reviewCount": 154,
+    "inStock": false,
+    "variants": [
+      {
+        "weight": "250 g",
+        "price": 229
+      },
+      {
+        "weight": "500 g",
+        "price": 439
+      }
+    ],
+    "description": "Wild Forest Honey 250g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Raw natural honey",
+    "tags": [
+      "vaagy-special",
+      "new"
+    ]
+  },
+  {
+    "id": "P022",
+    "slug": "wood-pressed-groundnut-oil-1l",
+    "name": "Wood Pressed Groundnut Oil 1L",
+    "category": "Cold Pressed Oils",
+    "images": [
+      "https://picsum.photos/seed/wood-pressed-groundnut-oil-1l-1/900/900",
+      "https://picsum.photos/seed/wood-pressed-groundnut-oil-1l-2/900/900"
+    ],
+    "originalPrice": 420,
+    "salePrice": 349,
+    "discountPercent": 17,
+    "rating": 4.8,
+    "reviewCount": 437,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 ml",
+        "price": 189
+      },
+      {
+        "weight": "1 L",
+        "price": 349
+      },
+      {
+        "weight": "5 L",
+        "price": 1699
+      }
+    ],
+    "description": "Wood Pressed Groundnut Oil 1L sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Cold pressed edible oil",
+    "tags": [
+      "best-selling",
+      "vaagy-special"
+    ]
+  },
+  {
+    "id": "P023",
+    "slug": "cold-pressed-sesame-oil-1l",
+    "name": "Cold Pressed Sesame Oil 1L",
+    "category": "Cold Pressed Oils",
+    "images": [
+      "https://picsum.photos/seed/cold-pressed-sesame-oil-1l-1/900/900",
+      "https://picsum.photos/seed/cold-pressed-sesame-oil-1l-2/900/900"
+    ],
+    "originalPrice": 479,
+    "salePrice": 399,
+    "discountPercent": 17,
+    "rating": 4.8,
+    "reviewCount": 308,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 ml",
+        "price": 214
+      },
+      {
+        "weight": "1 L",
+        "price": 399
+      },
+      {
+        "weight": "5 L",
+        "price": 1949
+      }
+    ],
+    "description": "Cold Pressed Sesame Oil 1L sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Cold pressed edible oil",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P024",
+    "slug": "cold-pressed-coconut-oil-1l",
+    "name": "Cold Pressed Coconut Oil 1L",
+    "category": "Cold Pressed Oils",
+    "images": [
+      "https://picsum.photos/seed/cold-pressed-coconut-oil-1l-1/900/900",
+      "https://picsum.photos/seed/cold-pressed-coconut-oil-1l-2/900/900"
+    ],
+    "originalPrice": 449,
+    "salePrice": 369,
+    "discountPercent": 18,
+    "rating": 4.7,
+    "reviewCount": 276,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 ml",
+        "price": 199
+      },
+      {
+        "weight": "1 L",
+        "price": 369
+      },
+      {
+        "weight": "5 L",
+        "price": 1795
+      }
+    ],
+    "description": "Cold Pressed Coconut Oil 1L sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Cold pressed edible oil",
+    "tags": [
+      "best-selling",
+      "new"
+    ]
+  },
+  {
+    "id": "P025",
+    "slug": "cold-pressed-sunflower-oil-1l",
+    "name": "Cold Pressed Sunflower Oil 1L",
+    "category": "Cold Pressed Oils",
+    "images": [
+      "https://picsum.photos/seed/cold-pressed-sunflower-oil-1l-1/900/900",
+      "https://picsum.photos/seed/cold-pressed-sunflower-oil-1l-2/900/900"
+    ],
+    "originalPrice": 379,
+    "salePrice": 309,
+    "discountPercent": 18,
+    "rating": 4.5,
+    "reviewCount": 189,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "500 ml",
+        "price": 169
+      },
+      {
+        "weight": "1 L",
+        "price": 309
+      },
+      {
+        "weight": "5 L",
+        "price": 1499
+      }
+    ],
+    "description": "Cold Pressed Sunflower Oil 1L sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "100% Cold pressed edible oil",
+    "tags": [
+      "new"
+    ]
+  },
+  {
+    "id": "P026",
+    "slug": "premium-almonds-250g",
+    "name": "Premium Almonds 250g",
+    "category": "Dry Fruits",
+    "images": [
+      "https://picsum.photos/seed/premium-almonds-250g-1/900/900",
+      "https://picsum.photos/seed/premium-almonds-250g-2/900/900"
+    ],
+    "originalPrice": 329,
+    "salePrice": 269,
+    "discountPercent": 18,
+    "rating": 4.7,
+    "reviewCount": 223,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "250 g",
+        "price": 269
+      },
+      {
+        "weight": "500 g",
+        "price": 529
+      }
+    ],
+    "description": "Premium Almonds 250g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Premium grade dried nuts and fruits",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P027",
+    "slug": "whole-cashews-250g",
+    "name": "Whole Cashews 250g",
+    "category": "Dry Fruits",
+    "images": [
+      "https://picsum.photos/seed/whole-cashews-250g-1/900/900",
+      "https://picsum.photos/seed/whole-cashews-250g-2/900/900"
+    ],
+    "originalPrice": 349,
+    "salePrice": 289,
+    "discountPercent": 17,
+    "rating": 4.6,
+    "reviewCount": 194,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "250 g",
+        "price": 289
+      },
+      {
+        "weight": "500 g",
+        "price": 569
+      }
+    ],
+    "description": "Whole Cashews 250g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Premium grade dried nuts and fruits",
+    "tags": [
+      "best-selling",
+      "new"
+    ]
+  },
+  {
+    "id": "P028",
+    "slug": "black-raisins-250g",
+    "name": "Black Raisins 250g",
+    "category": "Dry Fruits",
+    "images": [
+      "https://picsum.photos/seed/black-raisins-250g-1/900/900",
+      "https://picsum.photos/seed/black-raisins-250g-2/900/900"
+    ],
+    "originalPrice": 219,
+    "salePrice": 169,
+    "discountPercent": 23,
+    "rating": 4.5,
+    "reviewCount": 171,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "250 g",
+        "price": 169
+      },
+      {
+        "weight": "500 g",
+        "price": 329
+      }
+    ],
+    "description": "Black Raisins 250g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Premium grade dried nuts and fruits",
+    "tags": [
+      "new"
+    ]
+  },
+  {
+    "id": "P029",
+    "slug": "millet-murukku-200g",
+    "name": "Millet Murukku 200g",
+    "category": "Snacks",
+    "images": [
+      "https://picsum.photos/seed/millet-murukku-200g-1/900/900",
+      "https://picsum.photos/seed/millet-murukku-200g-2/900/900"
+    ],
+    "originalPrice": 119,
+    "salePrice": 89,
+    "discountPercent": 25,
+    "rating": 4.4,
+    "reviewCount": 312,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "200 g",
+        "price": 89
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 259
+      }
+    ],
+    "description": "Millet Murukku 200g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Millet, spices, cold pressed oil, and natural seasoning",
+    "tags": [
+      "best-selling",
+      "combo"
+    ]
+  },
+  {
+    "id": "P030",
+    "slug": "banana-chips-coconut-oil-150g",
+    "name": "Banana Chips in Coconut Oil 150g",
+    "category": "Snacks",
+    "images": [
+      "https://picsum.photos/seed/banana-chips-coconut-oil-150g-1/900/900",
+      "https://picsum.photos/seed/banana-chips-coconut-oil-150g-2/900/900"
+    ],
+    "originalPrice": 129,
+    "salePrice": 99,
+    "discountPercent": 23,
+    "rating": 4.6,
+    "reviewCount": 286,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "150 g",
+        "price": 99
+      },
+      {
+        "weight": "Pack of 3",
+        "price": 289
+      }
+    ],
+    "description": "Banana Chips in Coconut Oil 150g sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Millet, spices, cold pressed oil, and natural seasoning",
+    "tags": [
+      "best-selling"
+    ]
+  },
+  {
+    "id": "P031",
+    "slug": "family-organic-oil-combo-pack",
+    "name": "Family Organic Oil Combo Pack",
+    "category": "Special Combo",
+    "images": [
+      "https://picsum.photos/seed/family-organic-oil-combo-pack-1/900/900",
+      "https://picsum.photos/seed/family-organic-oil-combo-pack-2/900/900"
+    ],
+    "originalPrice": 1249,
+    "salePrice": 999,
+    "discountPercent": 20,
+    "rating": 4.8,
+    "reviewCount": 143,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "3 x 1 L",
+        "price": 999
+      },
+      {
+        "weight": "5 x 1 L",
+        "price": 1599
+      }
+    ],
+    "description": "Family Organic Oil Combo Pack sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Curated mix of Vaagay organic essentials",
+    "tags": [
+      "combo",
+      "best-selling",
+      "vaagy-special"
+    ]
+  },
+  {
+    "id": "P032",
+    "slug": "immunity-essentials-combo",
+    "name": "Immunity Essentials Combo",
+    "category": "Special Combo",
+    "images": [
+      "https://picsum.photos/seed/immunity-essentials-combo-1/900/900",
+      "https://picsum.photos/seed/immunity-essentials-combo-2/900/900"
+    ],
+    "originalPrice": 999,
+    "salePrice": 799,
+    "discountPercent": 20,
+    "rating": 4.6,
+    "reviewCount": 97,
+    "inStock": true,
+    "variants": [
+      {
+        "weight": "3 Product Kit",
+        "price": 799
+      }
+    ],
+    "description": "Immunity Essentials Combo sourced from trusted farms and prepared in small batches for everyday organic living.",
+    "benefits": "Supports clean eating with traditional Indian nutrition and farm-fresh quality.",
+    "ingredients": "Curated mix of Vaagay organic essentials",
+    "tags": [
+      "combo",
+      "vaagy-special"
+    ]
+  }
+]
+

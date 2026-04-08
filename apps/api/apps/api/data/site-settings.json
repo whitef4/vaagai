@@ -1,0 +1,180 @@
+{
+  "homeHeroSlides": [
+    "http://localhost:4000/uploads/products/1773932173448-7e24a805-603f-476b-851f-a08f8885f4e0.png",
+    "http://localhost:4000/uploads/products/1773932185721-1ad10fd9-a003-4a5b-b5be-80a01bdb9380.png",
+    "http://localhost:4000/uploads/products/1773932195639-581b9e48-a064-428f-9229-362687799cf7.png",
+    "http://localhost:4000/uploads/products/1773932206258-bec53bdc-ea0b-44ce-ad19-412241ba9c06.png",
+    "http://localhost:4000/uploads/products/1773932211256-c131d103-d49d-4263-bd30-15b98c1c2724.png"
+  ],
+  "whyChooseUsFeatureImages": {
+    "feature-organic": "http://localhost:4000/uploads/products/1774198159120-742b406f-81f7-4ed0-a58c-0fe1f8e6eebf.png",
+    "feature-farm-direct": "http://localhost:4000/uploads/products/1774198188409-50e4cd57-9546-4a4c-aa84-9e97ef631451.png",
+    "feature-lab-tested": "http://localhost:4000/uploads/products/1774198195152-b555ae7a-5dcb-4115-bda7-382cfc630247.png",
+    "feature-eco-packaging": "http://localhost:4000/uploads/products/1774198201987-2e95fd17-b49b-4d63-bdbf-df14bb066c82.png"
+  },
+  "shopByVideos": [
+    {
+      "id": "shop-video-001",
+      "title": "Moringa Herbal Tea Demo",
+      "description": "Quick brew and usage tips for moringa herbal infusion.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-1/720/1280",
+      "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "duration": "00:26",
+      "category": "Herbal",
+      "productName": "Moringa Herbal Tea 45g",
+      "productPrice": 240,
+      "productImage": "https://picsum.photos/seed/vaagay-reel-prod-1/180/180",
+      "productImages": [
+        "https://picsum.photos/seed/vaagay-reel-prod-1/180/180"
+      ],
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 1,
+      "createdAt": "2026-03-24T09:00:00.000Z",
+      "updatedAt": "2026-03-24T09:00:00.000Z"
+    },
+    {
+      "id": "shop-video-002",
+      "title": "Moringa Wheat Noodles Recipe",
+      "description": "A fast stir-fry meal idea with moringa wheat noodles.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-2/720/1280",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+      "duration": "00:29",
+      "category": "Noodles",
+      "productName": "Moringa Wheat Noodles 220g",
+      "productPrice": 171,
+      "productImage": "http://localhost:4000/uploads/products/1774625189404-bc024b61-bc72-49f0-b9f7-7424485a3137.png",
+      "productImages": [
+        "http://localhost:4000/uploads/products/1774625189404-bc024b61-bc72-49f0-b9f7-7424485a3137.png",
+        "http://localhost:4000/uploads/products/1774625202720-9304825f-801e-418f-9529-9cc6170079aa.png",
+        "http://localhost:4000/uploads/products/1774625215982-8acf38fc-b124-43ef-8b51-e952c35adb90.png"
+      ],
+      "productDescription": "good product",
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 2,
+      "createdAt": "2026-03-24T09:01:00.000Z",
+      "updatedAt": "2026-03-27T15:27:05.380Z"
+    },
+    {
+      "id": "shop-video-003",
+      "title": "Desi Honey Sourcing Story",
+      "description": "See how pure desi honey is sourced and bottled.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-3/720/1280",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "duration": "00:24",
+      "category": "Honey",
+      "productName": "Desi Honey 500g",
+      "productPrice": 387,
+      "productImage": "https://picsum.photos/seed/vaagay-reel-prod-3/180/180",
+      "productImages": [
+        "https://picsum.photos/seed/vaagay-reel-prod-3/180/180"
+      ],
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 3,
+      "createdAt": "2026-03-24T09:02:00.000Z",
+      "updatedAt": "2026-03-24T09:02:00.000Z"
+    },
+    {
+      "id": "shop-video-004",
+      "title": "Wood Pressed Oil Morning Routine",
+      "description": "How we use wood pressed oils in daily breakfast prep.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-4/720/1280",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "duration": "00:31",
+      "category": "Wood Pressed Oils",
+      "productName": "A2 Desi Cow Ghee 500ml",
+      "productPrice": 1046,
+      "productImage": "https://picsum.photos/seed/vaagay-reel-prod-4/180/180",
+      "productImages": [
+        "https://picsum.photos/seed/vaagay-reel-prod-4/180/180"
+      ],
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 4,
+      "createdAt": "2026-03-24T09:03:00.000Z",
+      "updatedAt": "2026-03-24T09:03:00.000Z"
+    },
+    {
+      "id": "shop-video-005",
+      "title": "Palm Jaggery Powder Uses",
+      "description": "Easy ways to replace refined sugar in drinks and sweets.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-5/720/1280",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+      "duration": "00:23",
+      "category": "Jaggery",
+      "productName": "Palm Jaggery Powder 500g",
+      "productPrice": 627,
+      "productImage": "https://picsum.photos/seed/vaagay-reel-prod-5/180/180",
+      "productImages": [
+        "https://picsum.photos/seed/vaagay-reel-prod-5/180/180"
+      ],
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 5,
+      "createdAt": "2026-03-24T09:04:00.000Z",
+      "updatedAt": "2026-03-24T09:04:00.000Z"
+    },
+    {
+      "id": "shop-video-006",
+      "title": "Tomato Wheat Noodles Quick Toss",
+      "description": "A spicy pan-toss style wheat noodles snack in minutes.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-6/720/1280",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+      "duration": "00:22",
+      "category": "Noodles",
+      "productName": "Tomato Wheat Noodles 220g",
+      "productPrice": 171,
+      "productImage": "https://picsum.photos/seed/vaagay-reel-prod-6/180/180",
+      "productImages": [
+        "https://picsum.photos/seed/vaagay-reel-prod-6/180/180"
+      ],
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 6,
+      "createdAt": "2026-03-24T09:05:00.000Z",
+      "updatedAt": "2026-03-24T09:05:00.000Z"
+    },
+    {
+      "id": "shop-video-007",
+      "title": "Millet Instant Noodles Plating",
+      "description": "Serving ideas for millet noodles to keep meals exciting.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-7/720/1280",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMobster.mp4",
+      "duration": "00:20",
+      "category": "Millets",
+      "productName": "Wheat Instant Noodles 250g",
+      "productPrice": 56,
+      "productImage": "https://picsum.photos/seed/vaagay-reel-prod-7/180/180",
+      "productImages": [
+        "https://picsum.photos/seed/vaagay-reel-prod-7/180/180"
+      ],
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 7,
+      "createdAt": "2026-03-24T09:06:00.000Z",
+      "updatedAt": "2026-03-24T09:06:00.000Z"
+    },
+    {
+      "id": "shop-video-008",
+      "title": "Organic Pantry Starter Essentials",
+      "description": "A practical shopping list for a clean pantry setup.",
+      "thumbnail": "https://picsum.photos/seed/vaagay-reel-8/720/1280",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerRoots.mp4",
+      "duration": "00:27",
+      "category": "Pantry",
+      "productName": "Milora 60% Cocoa Bar",
+      "productPrice": 389,
+      "productImage": "https://picsum.photos/seed/vaagay-reel-prod-8/180/180",
+      "productImages": [
+        "https://picsum.photos/seed/vaagay-reel-prod-8/180/180"
+      ],
+      "productUrl": "/collections",
+      "isActive": true,
+      "sortOrder": 8,
+      "createdAt": "2026-03-24T09:07:00.000Z",
+      "updatedAt": "2026-03-24T09:07:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+enum OrderStatus {
+  PENDING
+  PAID
+  PACKED
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+enum PaymentStatus {
+  CREATED
+  AUTHORIZED
+  CAPTURED
+  FAILED
+  REFUND_PENDING
+  REFUNDED
+}
+
+enum RefundStatus {
+  NOT_APPLICABLE
+  MANUAL_INITIATED
+  MANUAL_COMPLETED
+}
+
+enum ReservationStatus {
+  ACTIVE
+  CONSUMED
+  EXPIRED
+  CANCELLED
+}
+
+enum ReturnStatus {
+  REQUESTED
+  APPROVED
+  REJECTED
+  PICKUP_SCHEDULED
+  RECEIVED
+  COMPLETED
+}
+
+enum ReturnRefundStatus {
+  NOT_APPLICABLE
+  REFUND_INITIATED
+  REFUNDED
+}
+
+enum MarketingEventStatus {
+  PENDING
+  PROCESSED
+  FAILED
+}
+
+enum OtpChannel {
+  EMAIL
+  MOBILE
+}
+
+enum OAuthProvider {
+  GOOGLE
+  APPLE
+}
+
+model AdminUser {
+  id                   String   @id @default(auto()) @map("_id") @db.ObjectId
+  email                String   @unique
+  passwordHash         String
+  name                 String
+  isActive             Boolean  @default(true)
+  failedLoginAttempts  Int      @default(0)
+  lockUntil            DateTime?
+  twoFactorEnabled     Boolean  @default(false)
+  twoFactorOtpHash     String?
+  twoFactorOtpExpiresAt DateTime?
+  twoFactorOtpAttempts Int      @default(0)
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+  auditLogs            AuditLog[]
+}
+
+model CustomerUser {
+  id                      String                   @id @default(auto()) @map("_id") @db.ObjectId
+  email                   String                   @unique
+  passwordHash            String
+  name                    String
+  mobile                  String?
+  avatarUrl               String?
+  isActive                Boolean                  @default(true)
+  loyaltyPoints           Int                      @default(0)
+  referredByCode          String?
+  createdAt               DateTime                 @default(now())
+  updatedAt               DateTime                 @updatedAt
+  orders                  Order[]
+  reviews                 ProductReview[]
+  oauthAccounts           UserOauthAccount[]
+  wishlistItems           WishlistItem[]
+  savedForLaterItems      SaveForLaterItem[]
+  returnRequests          ReturnRequest[]
+  loyaltyLedgers          LoyaltyLedger[]
+  referralCode            ReferralCode?
+  referralEventsSent      ReferralEvent[]          @relation("ReferralSent")
+  referralEventsReceived  ReferralEvent[]          @relation("ReferralReceived")
+  backInStockSubscriptions BackInStockSubscription[]
+  marketingEvents         MarketingEvent[]
+}
+
+model Product {
+  id                      String                    @id @default(auto()) @map("_id") @db.ObjectId
+  slug                    String                    @unique
+  name                    String
+  category                String?
+  description             String
+  shortDescription        String?
+  imageUrl                String?
+  hoverImageUrls          String[]                  @default([])
+  isActive                Boolean                   @default(true)
+  isVaagaySpecial         Boolean                   @default(false)
+  isSpecialCombo          Boolean                   @default(false)
+  soldCount               Int                       @default(0)
+  stockStatus             String                    @default("IN_STOCK")
+  stockQuantity           Int                       @default(0)
+  createdAt               DateTime                  @default(now())
+  updatedAt               DateTime                  @updatedAt
+  variants                ProductVariant[]
+  reviews                 ProductReview[]
+  stockReservationItems   StockReservationItem[]
+  backInStockSubscriptions BackInStockSubscription[]
+  marketingEvents         MarketingEvent[]
+}
+
+model ProductVariant {
+  id               String            @id @default(auto()) @map("_id") @db.ObjectId
+  productId        String            @db.ObjectId
+  label            String
+  quantityMl       Int?
+  pricePaise       Int
+  comparePaise     Int?
+  isActive         Boolean           @default(true)
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  product          Product           @relation(fields: [productId], references: [id], onDelete: Cascade)
+  orderItems       OrderItem[]
+  wishlistItems    WishlistItem[]
+  savedForLaterItems SaveForLaterItem[]
+}
+
+model Order {
+  id                      String            @id @default(auto()) @map("_id") @db.ObjectId
+  userId                  String?           @db.ObjectId
+  orderNumber             String            @unique
+  customerName            String
+  customerMobile          String
+  customerEmail           String
+  addressLine1            String
+  addressLine2            String?
+  landmark                String?
+  city                    String
+  district                String
+  state                   String
+  pincode                 String
+  status                  OrderStatus       @default(PENDING)
+  cancellationReason      String?
+  cancellationRequestedAt DateTime?
+  refundStatus            RefundStatus      @default(NOT_APPLICABLE)
+  subtotalPaise           Int
+  offerDiscountPaise      Int               @default(0)
+  referralDiscountPaise   Int               @default(0)
+  gstPaise                Int
+  shippingPaise           Int
+  totalPaise              Int
+  pointsEarned            Int               @default(0)
+  referralCodeUsed        String?
+  deliveryDate            DateTime?
+  deliverySlotId          String?           @db.ObjectId
+  deliverySlotLabel       String?
+  courierTrackingUrl      String?
+  notes                   String?
+  createdAt               DateTime          @default(now())
+  updatedAt               DateTime          @updatedAt
+  items                   OrderItem[]
+  payments                Payment[]
+  invoice                 Invoice?
+  stockReservation        StockReservation?
+  returnRequests          ReturnRequest[]
+  marketingEvents         MarketingEvent[]
+  loyaltyLedgers          LoyaltyLedger[]
+  user                    CustomerUser?     @relation(fields: [userId], references: [id], onDelete: SetNull)
+  deliverySlot            DeliverySlot?     @relation(fields: [deliverySlotId], references: [id], onDelete: SetNull)
+}
+
+model OrderItem {
+  id              String         @id @default(auto()) @map("_id") @db.ObjectId
+  orderId         String         @db.ObjectId
+  productVariantId String?       @db.ObjectId
+  productName     String
+  variantLabel    String
+  quantity        Int
+  unitPricePaise  Int
+  lineTotalPaise  Int
+  order           Order          @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productVariant  ProductVariant? @relation(fields: [productVariantId], references: [id], onDelete: SetNull)
+}
+
+model Payment {
+  id                String        @id @default(auto()) @map("_id") @db.ObjectId
+  orderId           String        @db.ObjectId
+  provider          String        @default("RAZORPAY")
+  providerOrderId   String?
+  providerPaymentId String?       @unique
+  providerSignature String?
+  status            PaymentStatus @default(CREATED)
+  amountPaise       Int
+  rawPayload        Json?
+  paidAt            DateTime?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+  order             Order         @relation(fields: [orderId], references: [id], onDelete: Cascade)
+}
+
+model Invoice {
+  id            String   @id @default(auto()) @map("_id") @db.ObjectId
+  orderId       String   @unique @db.ObjectId
+  invoiceNumber String   @unique
+  gstin         String
+  cgstPaise     Int
+  sgstPaise     Int
+  totalPaise    Int
+  issuedAt      DateTime @default(now())
+  pdfUrl        String?
+  order         Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+}
+
+model AuditLog {
+  id          String    @id @default(auto()) @map("_id") @db.ObjectId
+  adminUserId String?   @db.ObjectId
+  action      String
+  entityType  String
+  entityId    String?
+  ipAddress   String?
+  userAgent   String?
+  payload     Json?
+  createdAt   DateTime  @default(now())
+  adminUser   AdminUser? @relation(fields: [adminUserId], references: [id], onDelete: SetNull)
+}
+
+model SignupOtp {
+  id               String     @id @default(auto()) @map("_id") @db.ObjectId
+  channel          OtpChannel
+  identifier       String
+  otpHash          String
+  name             String
+  email            String
+  mobile           String
+  passwordHash     String
+  attempts         Int        @default(0)
+  expiresAt        DateTime
+  consumedAt       DateTime?
+  createdAt        DateTime   @default(now())
+  updatedAt        DateTime   @updatedAt
+
+  @@unique([channel, identifier])
+}
+
+model UserOauthAccount {
+  id             String        @id @default(auto()) @map("_id") @db.ObjectId
+  userId         String        @db.ObjectId
+  provider       OAuthProvider
+  providerUserId String
+  createdAt      DateTime      @default(now())
+  user           CustomerUser  @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerUserId])
+}
+
+model ProductReview {
+  id          String       @id @default(auto()) @map("_id") @db.ObjectId
+  userId      String       @db.ObjectId
+  productId   String       @db.ObjectId
+  rating      Int
+  comment     String
+  mediaUrls   String[]
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  user        CustomerUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product     Product      @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+}
+
+model NewsletterSubscriber {
+  id                String   @id @default(auto()) @map("_id") @db.ObjectId
+  email             String   @unique
+  isActive          Boolean  @default(true)
+  notifyNewLaunches Boolean  @default(true)
+  notifyOffers      Boolean  @default(true)
+  notifyDiscounts   Boolean  @default(true)
+  notifyAlerts      Boolean  @default(true)
+  subscribedAt      DateTime @default(now())
+  unsubscribedAt    DateTime?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+model DeliverySlot {
+  id         String   @id @default(auto()) @map("_id") @db.ObjectId
+  label      String
+  startTime  String
+  endTime    String
+  sortOrder  Int      @default(0)
+  isActive   Boolean  @default(true)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  orders     Order[]
+}
+
+model ServiceablePincode {
+  id        String   @id @default(auto()) @map("_id") @db.ObjectId
+  pincode   String   @unique
+  city      String?
+  district  String?
+  state     String?
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model StockReservation {
+  id        String            @id @default(auto()) @map("_id") @db.ObjectId
+  orderId   String            @unique @db.ObjectId
+  status    ReservationStatus @default(ACTIVE)
+  expiresAt DateTime
+  createdAt DateTime          @default(now())
+  updatedAt DateTime          @updatedAt
+  order     Order             @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  items     StockReservationItem[]
+}
+
+model StockReservationItem {
+  id                 String           @id @default(auto()) @map("_id") @db.ObjectId
+  stockReservationId String           @db.ObjectId
+  productId          String           @db.ObjectId
+  quantity           Int
+  stockReservation   StockReservation @relation(fields: [stockReservationId], references: [id], onDelete: Cascade)
+  product            Product          @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+}
+
+model WishlistItem {
+  id               String         @id @default(auto()) @map("_id") @db.ObjectId
+  userId           String         @db.ObjectId
+  productVariantId String         @db.ObjectId
+  createdAt        DateTime       @default(now())
+  user             CustomerUser   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productVariant   ProductVariant @relation(fields: [productVariantId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productVariantId])
+}
+
+model SaveForLaterItem {
+  id               String         @id @default(auto()) @map("_id") @db.ObjectId
+  userId           String         @db.ObjectId
+  productVariantId String         @db.ObjectId
+  quantity         Int            @default(1)
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime       @updatedAt
+  user             CustomerUser   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  productVariant   ProductVariant @relation(fields: [productVariantId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productVariantId])
+}
+
+model ReturnRequest {
+  id            String           @id @default(auto()) @map("_id") @db.ObjectId
+  orderId       String           @db.ObjectId
+  userId        String           @db.ObjectId
+  reason        String
+  details       String?
+  status        ReturnStatus     @default(REQUESTED)
+  refundStatus  ReturnRefundStatus @default(NOT_APPLICABLE)
+  adminNote     String?
+  pickupDate    DateTime?
+  trackingCode  String?
+  createdAt     DateTime         @default(now())
+  updatedAt     DateTime         @updatedAt
+  order         Order            @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  user          CustomerUser     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([orderId, userId])
+}
+
+model LoyaltyLedger {
+  id           String       @id @default(auto()) @map("_id") @db.ObjectId
+  userId       String       @db.ObjectId
+  orderId      String?      @db.ObjectId
+  pointsDelta  Int
+  balanceAfter Int
+  reason       String
+  createdAt    DateTime     @default(now())
+  user         CustomerUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  order        Order?       @relation(fields: [orderId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+}
+
+model ReferralCode {
+  id        String       @id @default(auto()) @map("_id") @db.ObjectId
+  userId    String       @unique @db.ObjectId
+  code      String       @unique
+  isActive  Boolean      @default(true)
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+  user      CustomerUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ReferralEvent {
+  id             String       @id @default(auto()) @map("_id") @db.ObjectId
+  code           String
+  referrerUserId String       @db.ObjectId
+  referredUserId String       @unique @db.ObjectId
+  rewardPoints   Int          @default(100)
+  createdAt      DateTime     @default(now())
+  referrer       CustomerUser @relation("ReferralSent", fields: [referrerUserId], references: [id], onDelete: Cascade)
+  referred       CustomerUser @relation("ReferralReceived", fields: [referredUserId], references: [id], onDelete: Cascade)
+}
+
+model BackInStockSubscription {
+  id         String        @id @default(auto()) @map("_id") @db.ObjectId
+  userId     String?       @db.ObjectId
+  email      String
+  productId  String        @db.ObjectId
+  isActive   Boolean       @default(true)
+  notifiedAt DateTime?
+  createdAt  DateTime      @default(now())
+  user       CustomerUser? @relation(fields: [userId], references: [id], onDelete: SetNull)
+  product    Product       @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([email, productId])
+}
+
+model MarketingEvent {
+  id        String               @id @default(auto()) @map("_id") @db.ObjectId
+  type      String
+  status    MarketingEventStatus @default(PENDING)
+  userId    String?              @db.ObjectId
+  orderId   String?              @db.ObjectId
+  productId String?              @db.ObjectId
+  payload   Json?
+  createdAt DateTime             @default(now())
+  updatedAt DateTime             @updatedAt
+  user      CustomerUser?        @relation(fields: [userId], references: [id], onDelete: SetNull)
+  order     Order?               @relation(fields: [orderId], references: [id], onDelete: SetNull)
+  product   Product?             @relation(fields: [productId], references: [id], onDelete: SetNull)
+
+  @@index([type, status, createdAt])
+}
+
+model OperationalAlert {
+  id         String   @id @default(auto()) @map("_id") @db.ObjectId
+  source     String
+  level      String
+  message    String
+  payload    Json?
+  resolvedAt DateTime?
+  createdAt  DateTime @default(now())
+
+  @@index([source, createdAt])
+}

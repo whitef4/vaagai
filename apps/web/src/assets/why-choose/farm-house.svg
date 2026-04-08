@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="farm-bg" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eaf2ee" />
+      <stop offset="1" stop-color="#cfe1d8" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#farm-bg)" />
+  <path d="M15 30.5 32 17l17 13.5" stroke="#123025" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18.5 29.3V46h27V29.3" stroke="#184032" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27.5 46V36h9v10" stroke="#184032" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 25.5v-6h4.2" stroke="#2d6d54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="organic-bg" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eaf2ee" />
+      <stop offset="1" stop-color="#cfe1d8" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#organic-bg)" />
+  <path
+    d="M18 37.8c2-9.6 10-16.8 22.8-17.6 3.6 10.9-.7 23.1-12.4 25.8C23.1 47.1 19.5 43.5 18 37.8Z"
+    fill="#184032"
+  />
+  <path
+    d="M25 36.4c3.9-1.5 8.6-5 13.2-10.3"
+    stroke="#f4fff5"
+    stroke-width="2.8"
+    stroke-linecap="round"
+  />
+</svg>

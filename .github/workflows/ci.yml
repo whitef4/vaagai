@@ -1,0 +1,126 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate Prisma Client
+        run: npm run prisma:generate -w apps/api
+
+      - name: Lint, Typecheck, Build
+        run: npm run ci:verify
+
+  runtime-smoke:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NODE_ENV: test
+      PORT: "4000"
+      FRONTEND_URL: http://localhost:5173
+      DATABASE_URL: mongodb://127.0.0.1:27017/vaagay_ci
+      JWT_ADMIN_SECRET: ci_admin_secret_change_me_1234567890
+      JWT_USER_SECRET: ci_user_secret_change_me_1234567890
+      RAZORPAY_KEY_ID: rzp_test_ci
+      RAZORPAY_KEY_SECRET: ci_secret
+      RAZORPAY_WEBHOOK_SECRET: ci_webhook_secret
+      VITE_API_BASE_URL: http://localhost:4000
+      VITE_APP_NAME: Vaagay Farm Fresh
+      VITE_RAZORPAY_KEY_ID: rzp_test_ci
+    services:
+      mongo:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --quiet --eval \"db.adminCommand('ping').ok\""
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate Prisma Client
+        run: npm run prisma:generate -w apps/api
+
+      - name: Sync database schema
+        run: npm run prisma:db:push -w apps/api
+
+      - name: Seed demo data
+        run: npm run seed:demo -w apps/api
+
+      - name: Build API and Web
+        run: npm run build -w apps/api && npm run build -w apps/web
+
+      - name: Start API and Web
+        run: |
+          nohup npm run start -w apps/api >/tmp/api.log 2>&1 &
+          nohup npm run preview -w apps/web -- --host 0.0.0.0 --port 5173 >/tmp/web.log 2>&1 &
+
+      - name: Wait for API and Web readiness
+        run: |
+          for i in {1..40}; do
+            if curl -fsS http://localhost:4000/api/ready >/dev/null; then
+              break
+            fi
+            if [ "$i" -eq 40 ]; then
+              echo "API readiness check failed"
+              cat /tmp/api.log || true
+              exit 1
+            fi
+            sleep 2
+          done
+
+          for i in {1..40}; do
+            if curl -fsS http://localhost:5173 >/dev/null; then
+              break
+            fi
+            if [ "$i" -eq 40 ]; then
+              echo "Web readiness check failed"
+              cat /tmp/web.log || true
+              exit 1
+            fi
+            sleep 2
+          done
+
+      - name: Runtime smoke tests
+        shell: pwsh
+        run: |
+          ./scripts/smoke-tests.ps1 `
+            -BaseApi "http://localhost:4000" `
+            -BaseWeb "http://localhost:5173" `
+            -AdminEmail "admin@vaagay.com" `
+            -AdminPassword "Admin@12345"
+
+      - name: Print API/Web logs on failure
+        if: failure()
+        run: |
+          echo "---- API LOG ----"
+          cat /tmp/api.log || true
+          echo "---- WEB LOG ----"
+          cat /tmp/web.log || true

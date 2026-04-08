@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cat-oils",
+    "slug": "cold-pressed-oils",
+    "name": "Cold Pressed Oils",
+    "description": "Wood and cold pressed oils made in small batches.",
+    "image": "https://picsum.photos/seed/category-cold-pressed-oils/600/600",
+    "productCount": 4
+  },
+  {
+    "id": "cat-dry-fruits",
+    "slug": "dry-fruits",
+    "name": "Dry Fruits",
+    "description": "Premium quality nuts and dried fruits for healthy snacking.",
+    "image": "https://picsum.photos/seed/category-dry-fruits/600/600",
+    "productCount": 3
+  },
+  {
+    "id": "cat-honey",
+    "slug": "honey",
+    "name": "Honey",
+    "description": "Raw and unprocessed honey variants with natural enzymes.",
+    "image": "https://picsum.photos/seed/category-honey/600/600",
+    "productCount": 2
+  },
+  {
+    "id": "cat-jaggery",
+    "slug": "jaggery-sweeteners",
+    "name": "Jaggery & Sweeteners",
+    "description": "Traditional sweeteners with no refined sugar additives.",
+    "image": "https://picsum.photos/seed/category-jaggery-sweeteners/600/600",
+    "productCount": 2
+  },
+  {
+    "id": "cat-millet-noodles",
+    "slug": "millet-noodles-vermicelli",
+    "name": "Millet Noodles & Vermicelli",
+    "description": "Quick-cook millet noodles and vermicelli alternatives.",
+    "image": "https://picsum.photos/seed/category-millet-noodles-vermicelli/600/600",
+    "productCount": 3
+  },
+  {
+    "id": "cat-millets",
+    "slug": "millets",
+    "name": "Millets",
+    "description": "Ancient millet staples rich in fiber and minerals.",
+    "image": "https://picsum.photos/seed/category-millets/600/600",
+    "productCount": 4
+  },
+  {
+    "id": "cat-pasta",
+    "slug": "pasta",
+    "name": "Pasta",
+    "description": "Naturally colored wheat pasta with vegetable nutrition.",
+    "image": "https://picsum.photos/seed/category-pasta/600/600",
+    "productCount": 3
+  },
+  {
+    "id": "cat-ghee",
+    "slug": "pure-ghee",
+    "name": "Pure Ghee",
+    "description": "Traditional bilona-style and village ghee options.",
+    "image": "https://picsum.photos/seed/category-pure-ghee/600/600",
+    "productCount": 2
+  },
+  {
+    "id": "cat-rice",
+    "slug": "rice",
+    "name": "Rice",
+    "description": "Traditional unpolished and native rice varieties for healthy meals.",
+    "image": "https://picsum.photos/seed/category-rice/600/600",
+    "productCount": 3
+  },
+  {
+    "id": "cat-snacks",
+    "slug": "snacks",
+    "name": "Snacks",
+    "description": "Crunchy millet and traditional snacks made with better oils.",
+    "image": "https://picsum.photos/seed/category-snacks/600/600",
+    "productCount": 2
+  },
+  {
+    "id": "cat-combo",
+    "slug": "special-combo",
+    "name": "Special Combo",
+    "description": "Curated value bundles for family wellness and gifting.",
+    "image": "https://picsum.photos/seed/category-special-combo/600/600",
+    "productCount": 2
+  },
+  {
+    "id": "cat-spices",
+    "slug": "spices-edibles",
+    "name": "Spices & Edibles",
+    "description": "Kitchen essentials sourced from clean farms and mills.",
+    "image": "https://picsum.photos/seed/category-spices-edibles/600/600",
+    "productCount": 2
+  }
+]

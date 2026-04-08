@@ -1,0 +1,26 @@
+{
+  "name": "vaagay-the-farm-fresh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Farm-fresh edible oil e-commerce platform",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "dev:web": "npm run dev -w apps/web",
+    "dev:api": "npm run dev -w apps/api",
+    "build": "npm run build -w apps/web && npm run build -w apps/api",
+    "lint": "npm run lint -w apps/web && npm run lint -w apps/api",
+    "typecheck": "npm run typecheck -w apps/web && npm run typecheck -w apps/api",
+    "ci:verify": "npm run lint && npm run typecheck && npm run build",
+    "deploy:up": "docker compose --env-file .env.production up -d --build",
+    "deploy:down": "docker compose down",
+    "deploy:logs": "docker compose logs -f --tail=200",
+    "deploy:migrate": "docker compose --env-file .env.production exec api npm run prisma:migrate:deploy -w apps/api"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,9 @@
+{
+    "startedAt":  "2026-03-01T09:12:00.1365413+05:30",
+    "apiPid":  19540,
+    "webPid":  27636,
+    "apiOut":  ".run-logs\\api-dev-20260301-091200.out.log",
+    "apiErr":  ".run-logs\\api-dev-20260301-091200.err.log",
+    "webOut":  ".run-logs\\web-dev-20260301-091200.out.log",
+    "webErr":  ".run-logs\\web-dev-20260301-091200.err.log"
+}

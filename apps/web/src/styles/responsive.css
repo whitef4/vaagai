@@ -1,0 +1,465 @@
+/* Responsive Design System - Mobile First */
+
+/* Breakpoints */
+:root {
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+}
+
+/* Fluid Typography Scale */
+:root {
+  --text-fluid-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --text-fluid-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+  --text-fluid-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+  --text-fluid-lg: clamp(1.125rem, 1rem + 0.65vw, 1.375rem);
+  --text-fluid-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.75rem);
+  --text-fluid-2xl: clamp(1.5rem, 1.3rem + 1vw, 2.25rem);
+  --text-fluid-3xl: clamp(1.875rem, 1.5rem + 1.5vw, 3rem);
+  --text-fluid-4xl: clamp(2.25rem, 1.75rem + 2.25vw, 4rem);
+  --text-fluid-5xl: clamp(3rem, 2rem + 3vw, 5rem);
+}
+
+/* Fluid Spacing Scale */
+:root {
+  --space-fluid-1: clamp(0.25rem, 0.2rem + 0.25vw, 0.5rem);
+  --space-fluid-2: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
+  --space-fluid-3: clamp(0.75rem, 0.6rem + 0.75vw, 1.5rem);
+  --space-fluid-4: clamp(1rem, 0.8rem + 1vw, 2rem);
+  --space-fluid-5: clamp(1.5rem, 1.2rem + 1.5vw, 3rem);
+  --space-fluid-6: clamp(2rem, 1.5rem + 2vw, 4rem);
+  --space-fluid-8: clamp(3rem, 2rem + 3vw, 6rem);
+  --space-fluid-10: clamp(4rem, 2.5rem + 4vw, 8rem);
+  --space-fluid-12: clamp(6rem, 3rem + 6vw, 12rem);
+}
+
+/* Container Queries Setup */
+@supports (container-type: inline-size) {
+  .container-query-wrapper {
+    container-type: inline-size;
+    container-name: wrapper;
+  }
+}
+
+/* Mobile-First Grid System */
+.responsive-grid {
+  display: grid;
+  gap: var(--space-fluid-4);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .responsive-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .responsive-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Auto-fit Grid */
+.responsive-grid-auto {
+  display: grid;
+  gap: var(--space-fluid-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+/* Flex Layouts */
+.responsive-flex {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-fluid-4);
+}
+
+@media (min-width: 768px) {
+  .responsive-flex {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+/* Touch-friendly interactions */
+@media (pointer: coarse) {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .touch-button {
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  /* Increase tap targets on mobile */
+  button, a, input, select, textarea {
+    min-height: 44px;
+  }
+
+  /* Better touch scrolling */
+  .scroll-container {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+}
+
+/* Responsive Images */
+.responsive-img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.responsive-img-contain {
+  object-fit: contain;
+}
+
+/* Aspect Ratio Boxes */
+.aspect-video { aspect-ratio: 16 / 9; }
+.aspect-square { aspect-ratio: 1 / 1; }
+.aspect-portrait { aspect-ratio: 3 / 4; }
+.aspect-landscape { aspect-ratio: 4 / 3; }
+.aspect-cinema { aspect-ratio: 21 / 9; }
+
+/* Hide on mobile */
+@media (max-width: 767px) {
+  .hide-mobile { display: none !important; }
+}
+
+/* Hide on tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hide-tablet { display: none !important; }
+}
+
+/* Hide on desktop */
+@media (min-width: 1024px) {
+  .hide-desktop { display: none !important; }
+}
+
+/* Safe area insets for notched devices */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .safe-area-x {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  * {
+    background: transparent !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .contrast-border {
+    border: 2px solid currentColor;
+  }
+}
+
+/* Dark mode support with proper color schemes */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+  }
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-primary-green);
+  outline-offset: 2px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Text balance for better typography */
+.balance-text {
+  text-wrap: balance;
+}
+
+/* Line clamp utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* GPU Acceleration for animations */
+.gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* Responsive padding utilities */
+.p-fluid-4 { padding: var(--space-fluid-4); }
+.p-fluid-6 { padding: var(--space-fluid-6); }
+.p-fluid-8 { padding: var(--space-fluid-8); }
+
+.px-fluid-4 { padding-left: var(--space-fluid-4); padding-right: var(--space-fluid-4); }
+.px-fluid-6 { padding-left: var(--space-fluid-6); padding-right: var(--space-fluid-6); }
+
+.py-fluid-4 { padding-top: var(--space-fluid-4); padding-bottom: var(--space-fluid-4); }
+.py-fluid-6 { padding-top: var(--space-fluid-6); padding-bottom: var(--space-fluid-6); }
+.py-fluid-8 { padding-top: var(--space-fluid-8); padding-bottom: var(--space-fluid-8); }
+
+/* Gap utilities */
+.gap-fluid-2 { gap: var(--space-fluid-2); }
+.gap-fluid-4 { gap: var(--space-fluid-4); }
+.gap-fluid-6 { gap: var(--space-fluid-6); }
+
+/* Sticky positioning utilities */
+.sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(12px);
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+/* Skeleton loading animation */
+@keyframes skeleton {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.06) 25%,
+    rgba(0, 0, 0, 0.1) 50%,
+    rgba(0, 0, 0, 0.06) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeleton 1.5s ease-in-out infinite;
+}
+
+.dark .skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.06) 25%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0.06) 75%
+  );
+  background-size: 200% 100%;
+}
+
+/* Float animation for particles */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) translateX(0);
+  }
+  25% {
+    transform: translateY(-20px) translateX(10px);
+  }
+  50% {
+    transform: translateY(-10px) translateX(-10px);
+  }
+  75% {
+    transform: translateY(-30px) translateX(5px);
+  }
+}
+
+.animate-float {
+  animation: float 8s ease-in-out infinite;
+}
+
+/* Pulse glow animation */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(46, 125, 50, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 20px rgba(46, 125, 50, 0);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Shimmer effect for loading states */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transform: translateX(-100%);
+  animation: shimmer 2s infinite;
+}
+
+/* Responsive tables */
+@media (max-width: 767px) {
+  .responsive-table {
+    display: block;
+  }
+
+  .responsive-table thead {
+    display: none;
+  }
+
+  .responsive-table tbody,
+  .responsive-table tr {
+    display: block;
+  }
+
+  .responsive-table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  .responsive-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    margin-right: 1rem;
+  }
+}
+
+/* Viewport height fix for mobile browsers */
+.vh-fix {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.min-vh-fix {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Container queries for card components */
+@container wrapper (min-width: 400px) {
+  .cq-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@container wrapper (min-width: 700px) {
+  .cq-card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 50%, #81C784 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(46, 125, 50, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(46, 125, 50, 0.5);
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(129, 199, 132, 0.3);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(129, 199, 132, 0.5);
+}

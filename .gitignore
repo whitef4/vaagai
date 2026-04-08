@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+apps/api/prisma/migrations/
+
+# Temporary files
+.tmp/
+.tmp_*/
+tmp/
+*.tmp
+
+# IDE & tool configs
+.gemini/
+.claude/
+.vscode/
+.run-logs/
